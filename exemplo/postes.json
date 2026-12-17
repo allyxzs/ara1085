@@ -1,0 +1,148 @@
+{
+  "lamps": [
+    {
+      "id": "C-01",
+      "street": "Av. Central",
+      "status": "on",
+      "watts": 150,
+      "hours": 11.5,
+      "lux": 32
+    },
+    {
+      "id": "C-02",
+      "street": "Av. Central",
+      "status": "on",
+      "watts": 150,
+      "hours": 11.5,
+      "lux": 30
+    },
+    {
+      "id": "C-03",
+      "street": "Av. Central",
+      "status": "off",
+      "watts": 150,
+      "hours": 11.5,
+      "lux": 0
+    },
+    {
+      "id": "C-04",
+      "street": "Av. Central",
+      "status": "on",
+      "watts": 150,
+      "hours": 11.5,
+      "lux": 34
+    },
+    {
+      "id": "C-05",
+      "street": "Av. Central",
+      "status": "flicker",
+      "watts": 150,
+      "hours": 11.5,
+      "lux": 14
+    },
+    {
+      "id": "C-06",
+      "street": "Av. Central",
+      "status": "on",
+      "watts": 150,
+      "hours": 11.5,
+      "lux": 31
+    },
+    {
+      "id": "F-01",
+      "street": "Rua das Flores",
+      "status": "on",
+      "watts": 60,
+      "hours": 11.5,
+      "lux": 16
+    },
+    {
+      "id": "F-02",
+      "street": "Rua das Flores",
+      "status": "on",
+      "watts": 60,
+      "hours": 11.5,
+      "lux": 15
+    },
+    {
+      "id": "F-03",
+      "street": "Rua das Flores",
+      "status": "on",
+      "watts": 60,
+      "hours": 11.5,
+      "lux": 6
+    },
+    {
+      "id": "F-04",
+      "street": "Rua das Flores",
+      "status": "off",
+      "watts": 60,
+      "hours": 11.5,
+      "lux": 0
+    },
+    {
+      "id": "F-05",
+      "street": "Rua das Flores",
+      "status": "on",
+      "watts": 60,
+      "hours": 11.5,
+      "lux": 17
+    },
+    {
+      "id": "F-06",
+      "street": "Rua das Flores",
+      "status": "on",
+      "watts": 60,
+      "hours": 11.5,
+      "lux": 16
+    },
+    {
+      "id": "M-01",
+      "street": "Marginal Rio",
+      "status": "on",
+      "watts": 100,
+      "hours": 11.5,
+      "lux": 24
+    },
+    {
+      "id": "M-02",
+      "street": "Marginal Rio",
+      "status": "on",
+      "watts": 100,
+      "hours": 11.5,
+      "lux": 68
+    },
+    {
+      "id": "M-03",
+      "street": "Marginal Rio",
+      "status": "on",
+      "watts": 100,
+      "hours": 11.5,
+      "lux": 25
+    },
+    {
+      "id": "M-04",
+      "street": "Marginal Rio",
+      "status": "on",
+      "watts": 100,
+      "hours": 11.5,
+      "lux": 23
+    },
+    {
+      "id": "M-05",
+      "street": "Marginal Rio",
+      "status": "off",
+      "watts": 100,
+      "hours": 11.5,
+      "lux": 0
+    },
+    {
+      "id": "M-06",
+      "street": "Marginal Rio",
+      "status": "on",
+      "watts": 100,
+      "hours": 11.5,
+      "lux": 26
+    }
+  ]
+}
