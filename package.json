@@ -1,0 +1,17 @@
+{
+  "name": "ara1085-public-lighting-monitor",
+  "version": "1.0.0",
+  "description": "Public Lighting Monitor (Monitor de Ilumina\u00e7\u00e3o P\u00fablica): local street-light watch \u2014 uptime, nightly consumption, dark-pole alerts per street. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico assets/grafico.svg",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
